@@ -16,6 +16,7 @@ import com.xrosstools.idea.gef.routers.RouterStyle;
 import com.xrosstools.idea.gef.util.ConfigMenuProvider;
 import com.xrosstools.idea.gef.util.DataTypeEnum;
 import com.xrosstools.idea.gef.util.PropertyEntrySource;
+import com.xrosstools.xflow.idea.editor.actions.NodeGeneratorAction;
 import com.xrosstools.xflow.idea.editor.model.*;
 import com.xrosstools.xflow.idea.editor.parts.BaseNodePart;
 import com.xrosstools.xflow.idea.editor.parts.LinkPart;
@@ -68,6 +69,10 @@ public class XflowContextMenuProvider extends ContextMenuProvider implements Con
 
     private void buildNodeContextMenu(JPopupMenu menu, BaseNodePart part) {
         BaseNode node = (BaseNode)part.getModel();
+
+        if(NodeType.isReferToClass(node.getType()) || NodeType.isReferToClassMethod(node.getType()))
+            menu.add(createItem(new NodeGeneratorAction(project, node)));
+
         if(NodeType.isReferToClass(node.getType())) {
             ImplementationUtil.buildImplementationMenu(project, menu, node, PROP_IMPLEMENTATION, false);
             addSeparator(menu);
