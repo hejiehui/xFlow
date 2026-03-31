@@ -3,7 +3,6 @@ package com.xrosstools.xflow.idea.editor.model;
 import com.xrosstools.idea.gef.model.Node;
 import com.xrosstools.idea.gef.util.PropertyEntry;
 import com.xrosstools.idea.gef.util.PropertyEntrySource;
-import org.apache.commons.lang.text.StrBuilder;
 
 import java.awt.*;
 
@@ -52,12 +51,12 @@ public abstract class BaseNode extends Node<Link> implements PropertyConstants {
     }
 
     public String getTooltips() {
-        StrBuilder sb = new StrBuilder();
+        StringBuilder sb = new StringBuilder();
         if(getDisplayText() != null)
             sb.append(getDisplayText());
 
         if(description.get() != null)
-            sb.append(sb.size() == 0 ? description.get() : "\n" +  description.get());
+            sb.append(sb.length() == 0 ? description.get() : "\n" +  description.get());
         return sb.toString();
     }
 }
