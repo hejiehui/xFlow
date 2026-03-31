@@ -5,133 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c4747fcc-699e-4b7b-b127-cedc1cde4428" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/build.gradle.kts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gradle.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gradlew" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gradlew.bat" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/settings.gradle.kts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/BaseNode.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/plugin.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/pluginIcon.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/auto_activity.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/binary_router.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/end.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/event_activity.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/exclusive_router.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/flow.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/generate_helper.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/inclusive_router.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/link.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/parallel_router.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/properties.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/property.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/start.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/subflow_activity.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/task_activity.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/validator.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/wait_activity.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/xflow.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/icons/xflow1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/HelperTemplate.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/template.xflow" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dictionaries/.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/dom4j_1_6_1.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/uiDesigner.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/com.xrosstools.xflow.idea.editor.iml" beforeDir="false" afterPath="$PROJECT_DIR$/com.xrosstools.xflow.idea.editor.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/com.xrosstools.xflow.idea.editor.zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/com.xrosstools.xflow.idea.editor/META-INF/plugin.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/com.xrosstools.xflow.idea.editor/icons/generate_helper.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/com.xrosstools.xflow.idea.editor/icons/link.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/com.xrosstools.xflow.idea.editor/icons/validator.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/com.xrosstools.xflow.idea.editor/icons/xflow.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/com.xrosstools.xflow.idea.editor/templates/template.xflow" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/META-INF/plugin.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/auto_activity.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/binary_router.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/end.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/event_activity.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/exclusive_router.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/flow.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/generate_helper.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/inclusive_router.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/link.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/parallel_router.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/properties.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/property.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/start.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/subflow_activity.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/task_activity.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/validator.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/wait_activity.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/xflow.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/icons/xflow1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/templates/HelperTemplate.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resources/templates/template.xflow" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/NewXflowAction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/NewXflowAction.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/XflowEditorProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/XflowEditorProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/XflowFileType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/XflowFileType.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/XflowFileTypeFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/XflowFileTypeFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/XflowIcons.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/XflowIcons.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/XflowPanelContentProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/XflowPanelContentProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/XflowReferenceContributor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/XflowReferenceContributor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/actions/AwareCodeGenFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/actions/AwareCodeGenFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/actions/GenerateHelperAction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/actions/GenerateHelperAction.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/actions/NodeCodeGenFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/actions/NodeCodeGenFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/actions/NodeGeneratorAction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/actions/NodeGeneratorAction.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/commands/AdjustLinkCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/commands/AdjustLinkCommand.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/commands/CreateLinkCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/commands/CreateLinkCommand.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/commands/ReconnectLinkSourceCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/commands/ReconnectLinkSourceCommand.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/figures/ActivityNodeFigure.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/figures/ActivityNodeFigure.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/figures/RouterNodeFigure.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/figures/RouterNodeFigure.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/figures/WorkflowDiagramFigure.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/figures/WorkflowDiagramFigure.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/figures/WorkflowFigure.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/figures/WorkflowFigure.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/menus/XflowContextMenuProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/menus/XflowContextMenuProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/menus/XflowOutlineContextMenuProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/menus/XflowOutlineContextMenuProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/ActivityNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/ActivityNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/AutoActivityNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/AutoActivityNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/BaseNode.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/BinaryRouterNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/BinaryRouterNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/EndNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/EndNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/EventActivityNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/EventActivityNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/ExclusiveRouterNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/ExclusiveRouterNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/InclusiveRouterNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/InclusiveRouterNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/Link.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/Link.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/NodeType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/NodeType.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/ParallelRouterNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/ParallelRouterNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/PropertyConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/PropertyConstants.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/RouterNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/RouterNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/StartNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/StartNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/SubflowActivityNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/SubflowActivityNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/TaskActivityNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/TaskActivityNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/WaitActivityNode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/WaitActivityNode.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/Xflow.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/Xflow.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/XflowDiagram.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/XflowDiagram.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/model/XflowDiagramFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/model/XflowDiagramFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/parts/ActivityNodePart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/parts/ActivityNodePart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/parts/BaseNodePart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/parts/BaseNodePart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/parts/ImageNodePart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/parts/ImageNodePart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/parts/LinkPart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/parts/LinkPart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/parts/RouterNodePart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/parts/RouterNodePart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/parts/XflowDiagramPart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/parts/XflowDiagramPart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/parts/XflowPart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/parts/XflowPart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/parts/XflowPartFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/parts/XflowPartFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/policies/BaseNodePolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/policies/BaseNodePolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/policies/LinkEditPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/policies/LinkEditPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/policies/XflowDiagramPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/policies/XflowDiagramPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/policies/XflowPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/policies/XflowPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/treeparts/BaseNodeTreePart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/treeparts/BaseNodeTreePart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/treeparts/LinkTreePart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/treeparts/LinkTreePart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/treeparts/XflowDiagramTreePart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/treeparts/XflowDiagramTreePart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/treeparts/XflowTreePart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/treeparts/XflowTreePart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/xrosstools/xflow/idea/editor/treeparts/XflowTreePartFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/xrosstools/xflow/idea/editor/treeparts/XflowTreePartFactory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com.xrosstools.xflow.idea.editor.iml" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -170,12 +48,6 @@
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="com.xrosstools.xflow.idea.editor" type="f1a62948:ProjectNode" />
-                <item name="Tasks" type="e4a08cd1:TasksNode" />
-                <item name="intellij platform" type="c8890929:TasksNode$1" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="com.xrosstools.xflow.idea.editor" type="f1a62948:ProjectNode" />
                 <item name="Run Configurations" type="7b0102dc:RunConfigurationsNode" />
               </path>
             </expand>
@@ -202,35 +74,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.com.xrosstools.xflow.idea.editor [buildPlugin].executor": "Run",
-    "Gradle.com.xrosstools.xflow.idea.editor [build].executor": "Run",
-    "Gradle.com.xrosstools.xflow.idea.editor [clean].executor": "Run",
-    "Gradle.com.xrosstools.xflow.idea.editor [runWithLocalPlugins].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/赫杰辉/Documents/GitHub/xFlow/com.xrosstools.xflow.idea.editor",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.com.xrosstools.xflow.idea.editor [buildPlugin].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.com.xrosstools.xflow.idea.editor [build].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.com.xrosstools.xflow.idea.editor [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.com.xrosstools.xflow.idea.editor [runWithLocalPlugins].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/赫杰辉/Documents/GitHub/xFlow/com.xrosstools.xflow.idea.editor&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Global Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\赫杰辉\Documents\GitHub\xFlow\com.xrosstools.xflow.idea.editor" />
     </key>
   </component>
-  <component name="RunManager" selected="Gradle.com.xrosstools.xflow.idea.editor [runWithLocalPlugins]">
+  <component name="RunManager" selected="Gradle.com.xrosstools.xflow.idea.editor [buildPlugin]">
     <configuration name="com.xrosstools.xflow.idea.editor [buildPlugin]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -334,9 +207,9 @@
     <recent_temporary>
       <list>
         <item itemvalue="Gradle.com.xrosstools.xflow.idea.editor [runWithLocalPlugins]" />
-        <item itemvalue="Gradle.com.xrosstools.xflow.idea.editor [buildPlugin]" />
-        <item itemvalue="Gradle.com.xrosstools.xflow.idea.editor [build]" />
         <item itemvalue="Gradle.com.xrosstools.xflow.idea.editor [clean]" />
+        <item itemvalue="Gradle.com.xrosstools.xflow.idea.editor [build]" />
+        <item itemvalue="Gradle.com.xrosstools.xflow.idea.editor [buildPlugin]" />
       </list>
     </recent_temporary>
   </component>
