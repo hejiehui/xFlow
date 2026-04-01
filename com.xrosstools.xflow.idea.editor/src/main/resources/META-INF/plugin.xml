@@ -15,7 +15,13 @@
 
   <extensions defaultExtensionNs="com.intellij">
     <fileEditorProvider implementation="com.xrosstools.xflow.idea.editor.XflowEditorProvider"/>
-    <fileTypeFactory implementation="com.xrosstools.xflow.idea.editor.XflowFileTypeFactory"/>
+    <fileType name="Xross Flow Model File"
+              implementationClass="com.xrosstools.xflow.idea.editor.XflowFileType"
+              fieldName="INSTANCE"
+              extensions="xflow"
+              language="XML"
+              description="Xross Flow Model File"/>
+
     <psi.referenceContributor implementation="com.xrosstools.xflow.idea.editor.XflowReferenceContributor" language="XML"/>
   </extensions>
 
