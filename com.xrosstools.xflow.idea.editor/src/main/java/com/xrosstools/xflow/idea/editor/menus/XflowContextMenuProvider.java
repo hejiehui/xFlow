@@ -84,7 +84,8 @@ public class XflowContextMenuProvider extends ContextMenuProvider implements Con
         }
 
         if(NodeType.isPropertiesSupported(node.getType())) {
-            addDefinedPropertiesActions(project, menu, node);
+            String implementation = (String) node.get(PROP_IMPLEMENTATION).get();
+            ConfigMenuProvider.addPredefinedPropertiesMenu(project, menu, node, PROPERTIES_CATEGORY, implementation);
             ConfigMenuProvider.buildPropertyMenu(project, menu, PROPERTIES_CATEGORY, "property", node);
         }
     }
@@ -97,53 +98,53 @@ public class XflowContextMenuProvider extends ContextMenuProvider implements Con
                 menu.add(createItem(style.getDisplayName(), false, new PropertyChangeCommand(link, PROP_STYLE, curStyle, style)));
         }
     }
-
-    private void addDefinedPropertiesActions(Project project, JPopupMenu menu, BaseNode node) {
-        List<String> propKeys = new ArrayList<>();
-        Set<String> keys = node.keySet(PROPERTIES_CATEGORY);
-
-        String implementation = (String) node.get(PROP_IMPLEMENTATION).get();
-        if (ImplementationUtil.isEmpty(implementation))
-            return;
-
-        try {
-            String className = ImplementationUtil.getClassName(implementation);
-            PsiClass type = ImplementationUtil.findClass(project, className);
-
-            if (null != type) {
-                for (PsiField f : type.getFields()) {
-
-                    if (f.getNameIdentifier().getText().startsWith(PROPERTY_KEY_PREFIX) && f.getType().getPresentableText().equals("String")) {
-                        String text = f.getText();
-                        int start = text.indexOf('"');
-                        if (start <= 0)
-                            continue;
-
-                        int end = text.indexOf('"', start + 1);
-                        text = text.substring(start + 1, end);
-                        if (!keys.contains(text))
-                            propKeys.add(text);
-                    }
-                }
-            }
-        } catch (Throwable e) {
-            e.printStackTrace();
-        }
-
-        if (propKeys.size() == 0)
-            return;
-
-        JMenu subSetValue = new JMenu("Predefined properties");
-        for (String key : propKeys) {
-            JMenu createProperty = new JMenu(key);
-
-            for (String typeName : DataTypeEnum.CONFIGURABLE_NAMES) {
-                CreatePropertyCommand cmd = new CreatePropertyCommand(PROPERTIES_CATEGORY, node, DataTypeEnum.findByDisplayName(typeName));
-                cmd.setInputText(key);
-                createProperty.add(createItem(typeName, false, cmd));
-            }
-            subSetValue.add(createProperty);
-        }
-        menu.add(subSetValue);
-    }
+//
+//    private void addDefinedPropertiesActions(Project project, JPopupMenu menu, BaseNode node) {
+//        List<String> propKeys = new ArrayList<>();
+//        Set<String> keys = node.keySet(PROPERTIES_CATEGORY);
+//
+//        String implementation = (String) node.get(PROP_IMPLEMENTATION).get();
+//        if (ImplementationUtil.isEmpty(implementation))
+//            return;
+//
+//        try {
+//            String className = ImplementationUtil.getClassName(implementation);
+//            PsiClass type = ImplementationUtil.findClass(project, className);
+//
+//            if (null != type) {
+//                for (PsiField f : type.getFields()) {
+//
+//                    if (f.getNameIdentifier().getText().startsWith(PROPERTY_KEY_PREFIX) && f.getType().getPresentableText().equals("String")) {
+//                        String text = f.getText();
+//                        int start = text.indexOf('"');
+//                        if (start <= 0)
+//                            continue;
+//
+//                        int end = text.indexOf('"', start + 1);
+//                        text = text.substring(start + 1, end);
+//                        if (!keys.contains(text))
+//                            propKeys.add(text);
+//                    }
+//                }
+//            }
+//        } catch (Throwable e) {
+//            e.printStackTrace();
+//        }
+//
+//        if (propKeys.size() == 0)
+//            return;
+//
+//        JMenu subSetValue = new JMenu("Predefined properties");
+//        for (String key : propKeys) {
+//            JMenu createProperty = new JMenu(key);
+//
+//            for (String typeName : DataTypeEnum.CONFIGURABLE_NAMES) {
+//                CreatePropertyCommand cmd = new CreatePropertyCommand(PROPERTIES_CATEGORY, node, DataTypeEnum.findByDisplayName(typeName));
+//                cmd.setInputText(key);
+//                createProperty.add(createItem(typeName, false, cmd));
+//            }
+//            subSetValue.add(createProperty);
+//        }
+//        menu.add(subSetValue);
+//    }
 }
