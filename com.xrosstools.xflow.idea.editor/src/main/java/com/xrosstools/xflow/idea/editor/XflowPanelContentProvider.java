@@ -17,6 +17,8 @@ import com.xrosstools.xflow.idea.editor.treeparts.XflowTreePartFactory;
 import javax.swing.*;
 import javax.xml.parsers.DocumentBuilderFactory;
 import java.awt.*;
+import java.io.ByteArrayInputStream;
+import java.nio.charset.StandardCharsets;
 
 public class XflowPanelContentProvider extends AbstractPanelContentProvider<XflowDiagram> implements XflowIcons {
     private Project project;
@@ -36,6 +38,13 @@ public class XflowPanelContentProvider extends AbstractPanelContentProvider<Xflo
         diagram = factory.getFromXML(DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(virtualFile.getInputStream()));
         return diagram;
     }
+
+    @Override
+    public XflowDiagram getContent(String text) throws Exception {
+        diagram = factory.getFromXML(DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(text.getBytes(virtualFile.getCharset()))));
+        return diagram;
+    }
+
 
     @Override
     public void saveContent() throws Exception {
