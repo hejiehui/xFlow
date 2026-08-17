@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.xrosstools"
-version = "1.3.0"
+version = "1.3.1"
 
 val sandbox  : String by project
 
@@ -41,6 +41,7 @@ intellijPlatform {
         }
 
         changeNotes = """
+            <em>1.3.1</em>Solve all "slow operation is prohibited" issues, fix model reference.<br>
             <em>1.3.0</em>Support generate activity and router code.<br>
             <em>1.2.0</em>Support generate global and flow level used defined variable.<br>
             <em>1.1.1</em>Remove evaluator property from diagram.<br>

@@ -40,6 +40,12 @@ public class XflowPanelContentProvider extends AbstractPanelContentProvider<Xflo
     }
 
     @Override
+    public void saveContent() throws Exception {
+        String contentStr = convert(diagram);
+        virtualFile.setBinaryContent(contentStr.getBytes(virtualFile.getCharset()));
+    }
+
+    @Override
     public XflowDiagram convert(String text) throws Exception {
         diagram = factory.getFromXML(DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(new ByteArrayInputStream(text.getBytes(virtualFile.getCharset()))));
         return diagram;
@@ -48,12 +54,6 @@ public class XflowPanelContentProvider extends AbstractPanelContentProvider<Xflo
     @Override
     public String convert(XflowDiagram diagram) throws Exception {
         return XflowDiagramFactory.format(factory.convertToXML(diagram));
-    }
-
-    @Override
-    public void saveContent() throws Exception {
-        String contentStr = convert(diagram);
-        virtualFile.setBinaryContent(contentStr.getBytes(virtualFile.getCharset()));
     }
 
     @Override
