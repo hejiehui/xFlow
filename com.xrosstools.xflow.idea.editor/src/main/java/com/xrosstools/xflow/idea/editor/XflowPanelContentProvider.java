@@ -20,12 +20,18 @@ import java.awt.*;
 import java.io.ByteArrayInputStream;
 import java.nio.charset.StandardCharsets;
 
+import static com.xrosstools.idea.gef.actions.CodeGenHelper.findResourcesPath;
+
 public class XflowPanelContentProvider extends AbstractPanelContentProvider<XflowDiagram> implements XflowIcons {
     private Project project;
     private VirtualFile virtualFile;
     private XflowDiagram diagram;
 
     private XflowDiagramFactory factory = new XflowDiagramFactory();
+
+    public XflowPanelContentProvider() {
+        super(null);
+    }
 
     public XflowPanelContentProvider(Project project, VirtualFile virtualFile) {
         super(virtualFile);
@@ -66,7 +72,9 @@ public class XflowPanelContentProvider extends AbstractPanelContentProvider<Xflo
             palette.add(createNodeButton(type.getDisplayName(), type.getTypeIcon(), type.getTypeClass()));
         }
 
-        palette.add(createPaletteButton(register(new GenerateHelperAction(project, virtualFile)), GENERATE_HELPER_ICON, GenerateHelperAction.GENERATE_HELPER));
+        String fileName = virtualFile.getNameWithoutExtension();
+        String filePath = findResourcesPath(project, virtualFile);
+        palette.add(createPaletteButton(register(new GenerateHelperAction(fileName, filePath)), GENERATE_HELPER_ICON, GenerateHelperAction.GENERATE_HELPER));
     }
 
     private JButton createConnectionButton() {

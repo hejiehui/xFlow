@@ -15,7 +15,7 @@ public enum NodeType implements XflowIcons {
     SUBFLOW_ACTIVITY(SubflowActivityNode.class, SUBFLOW_ACTIVITY_ICON),
 
     BINARY_ROUTER(BinaryRouterNode.class, BINARY_ROUTER_ICON),
-    INCLUSIVE_ROUTER(InclusiveRouterNode.class, INCLUSIVE_ROUTER__ICON),
+    INCLUSIVE_ROUTER(InclusiveRouterNode.class, INCLUSIVE_ROUTER_ICON),
     EXCLUSIVE_ROUTER(ExclusiveRouterNode.class, EXCLUSIVE_ROUTER_ICON),
     PARALLEL_ROUTER(ParallelRouterNode.class, PARALLEL_ROUTER_ICON),
     ;

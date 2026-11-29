@@ -1,7 +1,7 @@
 package com.xrosstools.xflow.idea.editor.menus;
 
 import com.intellij.openapi.project.Project;
-import com.xrosstools.idea.gef.ContentChangeListener;
+import com.xrosstools.gef.ContentChangeListener;
 import com.xrosstools.idea.gef.ContextMenuProvider;
 import com.xrosstools.xflow.idea.editor.model.XflowDiagram;
 

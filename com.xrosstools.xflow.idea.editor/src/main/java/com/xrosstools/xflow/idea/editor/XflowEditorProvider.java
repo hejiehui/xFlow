@@ -6,9 +6,11 @@ import com.intellij.openapi.project.Project;
 import com.intellij.openapi.vfs.VirtualFile;
 import com.xrosstools.idea.gef.AbstractDiagramEditorProvider;
 import com.xrosstools.idea.gef.PanelContentProvider;
+import com.xrosstools.gef.ContentProvider;
+import com.xrosstools.xflow.idea.editor.model.XflowDiagram;
 import org.jetbrains.annotations.NotNull;
 
-public class XflowEditorProvider extends AbstractDiagramEditorProvider {
+public class XflowEditorProvider extends AbstractDiagramEditorProvider<XflowDiagram> {
     @Override
     public FileType getFileType() {
         return XflowFileType.INSTANCE;
@@ -26,8 +28,13 @@ public class XflowEditorProvider extends AbstractDiagramEditorProvider {
     }
 
     @Override
-    public PanelContentProvider createPanelContentProvider(@NotNull Project project, @NotNull VirtualFile virtualFile) {
+    public PanelContentProvider<XflowDiagram> createPanelContentProvider(@NotNull Project project, @NotNull VirtualFile virtualFile) {
         return new XflowPanelContentProvider(project, virtualFile);
+    }
+
+    public ContentProvider<XflowDiagram> createContentProvider(VirtualFile virtualFile) {
+        //TODO is this right? using url instead of relative path?
+        return new XflowContentProvider(virtualFile.getUrl(), virtualFile.getNameWithoutExtension());
     }
 
     @NotNull

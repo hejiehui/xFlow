@@ -1,7 +1,13 @@
 package com.xrosstools.xflow.idea.editor.parts;
 
+import com.google.gson.JsonObject;
 import com.intellij.openapi.project.Project;
-import com.xrosstools.idea.gef.actions.ImplementationUtil;
+import com.xrosstools.gef.lsp.LspEditorFacade;
+import com.xrosstools.gef.lsp.actions.ActionAdapter;
+import com.xrosstools.idea.gef.ImplementationUtil;
+import com.xrosstools.idea.gef.actions.Action;
+import com.xrosstools.idea.gef.actions.ImplementationMenuBuilder;
+import com.xrosstools.idea.gef.actions.OpenImplementationAction;
 import com.xrosstools.idea.gef.figures.AbstractAnchor;
 import com.xrosstools.idea.gef.figures.CommonStyleAnchor;
 import com.xrosstools.idea.gef.parts.AbstractConnectionEditPart;
@@ -22,14 +28,19 @@ public abstract class BaseNodePart extends AbstractNodeEditPart implements Prope
         return new BaseNodePolicy();
     }
 
+//    @Override
+//    public void performAction() {
+//        BaseNode node = (BaseNode) getModel();
+//
+//        String impl = (String)node.getPropertyValue(PROP_IMPLEMENTATION);
+//
+//        if(!ImplementationUtil.isEmpty(impl))
+//            ImplementationUtil.openImpl(project, impl);
+//    }
+
     @Override
-    public void performAction() {
-        BaseNode node = (BaseNode) getModel();
-
-        String impl = (String)node.getPropertyValue(PROP_IMPLEMENTATION);
-
-        if(!ImplementationUtil.isEmpty(impl))
-            ImplementationUtil.openImpl(project, impl);
+    public JsonObject getActionRequest() {
+        return openImplementation((String)((BaseNode) getModel()).getPropertyValue(PROP_IMPLEMENTATION));
     }
 
     public AbstractAnchor getSourceConnectionAnchor(AbstractConnectionEditPart connectionEditPart) {

@@ -1,6 +1,5 @@
 package com.xrosstools.xflow.idea.editor.actions;
 
-import com.intellij.openapi.project.Project;
 import com.xrosstools.idea.gef.actions.codegen.AbstractOptionalGeneratorAction;
 import com.xrosstools.idea.gef.actions.codegen.ImplementationGenerator;
 import com.xrosstools.idea.gef.commands.Command;
@@ -50,7 +49,7 @@ public class NodeGeneratorAction extends AbstractOptionalGeneratorAction {
         return new PropertyChangeCommand(source, PropertyConstants.PROP_IMPLEMENTATION, fullClassName);
     }
 
-    public NodeGeneratorAction(Project project, BaseNode node){
-        super(project, node, node.getType().getDisplayName());
+    public NodeGeneratorAction(BaseNode node){
+        super(node, node.getType().getDisplayName());
     }
 }

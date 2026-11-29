@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.xrosstools"
-version = "1.3.1"
+version = "1.3.2-SNAPSHOT"
 
 val sandbox  : String by project
 

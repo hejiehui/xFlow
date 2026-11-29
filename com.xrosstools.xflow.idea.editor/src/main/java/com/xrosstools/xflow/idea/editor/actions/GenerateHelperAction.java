@@ -1,8 +1,6 @@
 package com.xrosstools.xflow.idea.editor.actions;
 
-import com.intellij.openapi.project.Project;
-import com.intellij.openapi.vfs.VirtualFile;
-import com.xrosstools.idea.gef.ContentChangeListener;
+import com.xrosstools.gef.ContentChangeListener;
 import com.xrosstools.idea.gef.actions.AbstractCodeGenerator;
 import com.xrosstools.idea.gef.util.PropertyEntrySource;
 import com.xrosstools.xflow.idea.editor.model.BaseNode;
@@ -52,14 +50,22 @@ public class GenerateHelperAction extends AbstractCodeGenerator implements Prope
     private static final String INVALID_NODE_ID =
             "        /*  Error!!! No. %d node's Id is empty. */\n";
 
-    private Project project;
-    private VirtualFile file;
+    private String fileName;
+    private String filePath;
     private XflowDiagram diagram;
 
-    public GenerateHelperAction(Project project, VirtualFile file){
-        super(project, "Generate model factory");
-        this.project = project;
-        this.file = file;
+    public GenerateHelperAction(String fileName, String filePath){
+        super("Generate model factory");
+        this.fileName = fileName;
+        this.filePath = filePath;
+    }
+
+    public String getFileName() {
+        return fileName;
+    }
+
+    public String getFilePath() {
+        return filePath;
     }
 
     public void contentChanged(XflowDiagram diagram) {
@@ -67,7 +73,7 @@ public class GenerateHelperAction extends AbstractCodeGenerator implements Prope
     }
 
     public String getDefaultFileName() {
-        return fileToClassName(file.getNameWithoutExtension());
+        return fileToClassName(fileName);
     }
 
     @Override
@@ -77,7 +83,7 @@ public class GenerateHelperAction extends AbstractCodeGenerator implements Prope
         replace(codeBuf, "!DESCRIPTION!", getValue(diagram.getDescription()));
         replace(codeBuf, "!LAST_GENERATE_TIME!", ZonedDateTime.now().toString());
         replace(codeBuf, "!FACTORY_CLASS!", fileName);
-        replace(codeBuf, "!MODEL_PATH!", findResourcesPath(project, file));
+        replace(codeBuf, "!MODEL_PATH!", filePath);
 
         replace(codeBuf, "!FLOW_DEFINITIONS!", "\n" + generateBody().toString());
 
