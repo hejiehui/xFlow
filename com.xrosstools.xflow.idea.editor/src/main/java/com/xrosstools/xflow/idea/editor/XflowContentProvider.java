@@ -31,6 +31,10 @@ public class XflowContentProvider extends AbstractContentProvider<XflowDiagram> 
 
     private Map<Icon, String> iconStringMap = new HashMap<Icon, String>();
 
+    public XflowContentProvider(String uri) {
+        this(uri, getFileName(uri));
+    }
+
     public XflowContentProvider(String uri, String fileName) {
         this.uri = uri;
         this.fileName = fileName;
@@ -96,7 +100,7 @@ public class XflowContentProvider extends AbstractContentProvider<XflowDiagram> 
             actions.add(createModelAction(type.getDisplayName(), type.getTypeClass(), type.getTypeIcon()));
         }
 
-        actions.add(register(new GenerateHelperAction(fileName, uri)));
+        actions.add(register(new GenerateHelperAction(fileName, uri, diagram)));
         return actions;
     }
 

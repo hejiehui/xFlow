@@ -2,11 +2,12 @@ package com.xrosstools.xflow.idea.editor.parts;
 
 import com.google.gson.JsonObject;
 import com.intellij.openapi.project.Project;
-import com.xrosstools.gef.lsp.LspEditorFacade;
+import com.xrosstools.gef.lsp.JsonEditorConstants;
 import com.xrosstools.gef.lsp.actions.ActionAdapter;
 import com.xrosstools.idea.gef.ImplementationUtil;
 import com.xrosstools.idea.gef.actions.Action;
 import com.xrosstools.idea.gef.actions.ImplementationMenuBuilder;
+import com.xrosstools.idea.gef.actions.JavaFacade;
 import com.xrosstools.idea.gef.actions.OpenImplementationAction;
 import com.xrosstools.idea.gef.figures.AbstractAnchor;
 import com.xrosstools.idea.gef.figures.CommonStyleAnchor;
@@ -28,15 +29,15 @@ public abstract class BaseNodePart extends AbstractNodeEditPart implements Prope
         return new BaseNodePolicy();
     }
 
-//    @Override
-//    public void performAction() {
-//        BaseNode node = (BaseNode) getModel();
-//
-//        String impl = (String)node.getPropertyValue(PROP_IMPLEMENTATION);
-//
-//        if(!ImplementationUtil.isEmpty(impl))
-//            ImplementationUtil.openImpl(project, impl);
-//    }
+    @Override
+    public void performAction(JavaFacade platformFacade) {
+        BaseNode node = (BaseNode) getModel();
+
+        String impl = (String)node.getPropertyValue(PROP_IMPLEMENTATION);
+
+        if(!ImplementationUtil.isEmpty(impl))
+            platformFacade.openImpl(impl);
+    }
 
     @Override
     public JsonObject getActionRequest() {

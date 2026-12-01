@@ -3,6 +3,7 @@ package com.xrosstools.xflow.idea.editor.actions;
 import com.xrosstools.gef.ContentChangeListener;
 import com.xrosstools.idea.gef.actions.AbstractCodeGenerator;
 import com.xrosstools.idea.gef.util.PropertyEntrySource;
+import com.xrosstools.xflow.idea.editor.XflowIcons;
 import com.xrosstools.xflow.idea.editor.model.BaseNode;
 import com.xrosstools.xflow.idea.editor.model.PropertyConstants;
 import com.xrosstools.xflow.idea.editor.model.Xflow;
@@ -54,10 +55,13 @@ public class GenerateHelperAction extends AbstractCodeGenerator implements Prope
     private String filePath;
     private XflowDiagram diagram;
 
-    public GenerateHelperAction(String fileName, String filePath){
+    public GenerateHelperAction(String fileName, String filePath, XflowDiagram diagram){
         super("Generate model factory");
+        setText(GENERATE_HELPER);
+        setIcon(XflowIcons.GENERATE_HELPER_ICON);
         this.fileName = fileName;
         this.filePath = filePath;
+        contentChanged(diagram);
     }
 
     public String getFileName() {

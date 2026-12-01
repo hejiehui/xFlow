@@ -74,7 +74,7 @@ public class XflowPanelContentProvider extends AbstractPanelContentProvider<Xflo
 
         String fileName = virtualFile.getNameWithoutExtension();
         String filePath = findResourcesPath(project, virtualFile);
-        palette.add(createPaletteButton(register(new GenerateHelperAction(fileName, filePath)), GENERATE_HELPER_ICON, GenerateHelperAction.GENERATE_HELPER));
+        palette.add(createPaletteButton(register(new GenerateHelperAction(fileName, filePath, diagram)), GENERATE_HELPER_ICON, GenerateHelperAction.GENERATE_HELPER));
     }
 
     private JButton createConnectionButton() {
